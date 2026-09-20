@@ -1,325 +1,425 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Inês da Trindade Abreu — Work in Progress">
-    <title>Inês da Trindade Abreu</title>
-    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        /* ── CSS Variables ────────────────────────────────────── */
-        :root {
-            --bg-primary: #F5F0E8;
-            --bg-secondary: #EDE4D0;
-            --bg-card: #FAF7F2;
-            --green-dark: #2D5016;
-            --teal: #2A6B6B;
-            --purpura: #6B2D6B;
-            --navy: #1B2A4A;
-            --burgundy: #6B1A2A;
-            --gold: #C9A84C;
-            --gold-dark: #8B6914;
-            --text-primary: #1C1C1A;
-            --text-secondary: #4A4035;
-            --text-muted: #7A6E5F;
-            --border-color: #C4B49A;
-            --border-light: #DDD4BE;
-            --shadow-lg: 0 8px 32px rgba(44, 30, 10, 0.18);
-        }
-        [data-theme="dark"] {
-            --bg-primary: #1E1C18;
-            --bg-secondary: #252318;
-            --bg-card: #2C291E;
-            --green-dark: #5C7A3A;
-            --teal: #3D7A7A;
-            --purpura: #7A4A7A;
-            --navy: #4A6080;
-            --burgundy: #8A3045;
-            --gold: #B8943A;
-            --gold-dark: #9A7820;
-            --text-primary: #E8E0CC;
-            --text-secondary: #B8A888;
-            --text-muted: #7A6E5A;
-            --border-color: #3A3228;
-            --border-light: #302C22;
-            --shadow-lg: 0 8px 32px rgba(0,0,0,0.55);
-        }
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Inês da Trindade Abreu — graduate researcher in physics and history of science.">
 
-        /* ── Reset & Base ─────────────────────────────────────── */
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { font-size: 16px; }
-        body {
-            font-family: 'Crimson Pro', Georgia, serif;
-            background-color: var(--bg-primary);
-            color: var(--text-primary);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            transition: background-color 0.4s ease, color 0.4s ease;
-            padding: 3rem 1.2rem;
-            position: relative;
-        }
+  <title>Common Room — Inês da Trindade Abreu</title>
 
-        /* ── Ambient parchment glow ───────────────────────────── */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background-image:
-                radial-gradient(circle at 12% 18%, rgba(201,168,76,0.07) 0, transparent 42%),
-                radial-gradient(circle at 88% 82%, rgba(107,26,42,0.06) 0, transparent 42%),
-                radial-gradient(circle at 50% 50%, rgba(27,42,74,0.04) 0, transparent 58%);
-            pointer-events: none;
-            z-index: 0;
-        }
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
 
-        /* ── Theme Toggle ─────────────────────────────────────── */
-        .theme-toggle {
-            position: fixed;
-            top: 1.1rem;
-            right: 1.4rem;
-            width: 38px; height: 38px;
-            border-radius: 50%;
-            border: 1px solid var(--border-color);
-            background: var(--bg-secondary);
-            color: var(--text-secondary);
-            display: flex; align-items: center; justify-content: center;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            z-index: 100;
-        }
-        .theme-toggle:hover { background: var(--bg-card); color: var(--purpura); border-color: var(--purpura); }
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
 
-        /* ── Notice Card ──────────────────────────────────────── */
-        .notice {
-            position: relative;
-            z-index: 1;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            max-width: 660px;
-            width: 100%;
-            padding: clamp(2.8rem, 7vw, 4.5rem) clamp(2rem, 6vw, 4.5rem);
-            box-shadow: var(--shadow-lg);
-            text-align: center;
-            animation: pageFadeIn 0.6s ease forwards;
-        }
-        /* Five-colour illuminated top bar */
-        .notice::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 4px;
-            background: linear-gradient(to right, var(--gold), var(--burgundy), var(--purpura), var(--navy), var(--teal), var(--green-dark));
-            border-radius: 6px 6px 0 0;
-        }
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-        /* ── Wax Seal ─────────────────────────────────────────── */
-        .wax-seal {
-            width: 68px; height: 68px;
-            border-radius: 50%;
-            background: radial-gradient(circle at 36% 36%, var(--burgundy), #3A0A14);
-            border: 3px solid var(--gold);
-            box-shadow: 0 3px 10px rgba(107,26,42,0.4), inset 0 1px 4px rgba(255,255,255,0.08);
-            display: flex; align-items: center; justify-content: center;
-            margin: 0 auto 2rem;
-            font-family: 'IM Fell English', serif;
-            font-size: 1.6rem;
-            color: var(--gold);
-            animation: sealPulse 4s ease-in-out infinite;
-        }
-        @keyframes sealPulse {
-            0%, 100% { box-shadow: 0 3px 10px rgba(107,26,42,0.4), inset 0 1px 4px rgba(255,255,255,0.08); }
-            50%       { box-shadow: 0 3px 20px rgba(107,26,42,0.6), 0 0 28px rgba(201,168,76,0.22), inset 0 1px 4px rgba(255,255,255,0.08); }
-        }
-
-        /* ── Section label ────────────────────────────────────── */
-        .section-label {
-            font-family: 'Nunito', sans-serif;
-            font-size: 0.72rem;
-            font-weight: 600;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--purpura);
-            display: block;
-            margin-bottom: 0.7rem;
-        }
-
-        /* ── Heading ──────────────────────────────────────────── */
-        h1 {
-            font-family: 'IM Fell English', Georgia, serif;
-            font-size: clamp(2rem, 5.5vw, 3rem);
-            color: var(--green-dark);
-            line-height: 1.2;
-            letter-spacing: 0.01em;
-        }
-
-        /* ── Star cluster ─────────────────────────────────────── */
-        .star-cluster {
-            display: block;
-            text-align: center;
-            margin: 1rem 0;
-            color: var(--gold);
-            animation: goldShimmer 3s ease-in-out infinite;
-        }
-        .star-sm { font-size: 0.72em; opacity: 0.75; vertical-align: middle; }
-        .star-lg { font-size: 1.3em; vertical-align: middle; margin: 0 0.07em; }
-        @keyframes goldShimmer { 0%,100%{opacity:.55} 50%{opacity:1} }
-
-        /* ── Body text ────────────────────────────────────────── */
-        .notice-body {
-            font-size: 1.18rem;
-            color: var(--text-secondary);
-            line-height: 1.85;
-            margin: 1.2rem auto 0;
-            max-width: 50ch;
-        }
-
-        /* ── Ornament divider ─────────────────────────────────── */
-        .ornament-divider {
-            display: flex; align-items: center; justify-content: center;
-            gap: 0.7rem;
-            color: var(--gold);
-            font-size: 0.9rem;
-            letter-spacing: 0.4em;
-            opacity: 0.75;
-            margin: 2rem 0;
-            user-select: none;
-        }
-        .ornament-divider::before,
-        .ornament-divider::after {
-            content: ''; display: block; flex: 1;
-            height: 1px; background: var(--border-color);
-        }
-
-        /* ── Contact block ────────────────────────────────────── */
-        .contact-wrap { margin-top: 0.2rem; }
-        .contact-label {
-            font-family: 'Nunito', sans-serif;
-            font-size: 0.72rem;
-            font-weight: 600;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            display: block;
-            margin-bottom: 0.55rem;
-        }
-        .contact-email {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.18rem;
-            color: var(--teal);
-            text-decoration: none;
-            transition: color 0.2s ease;
-            word-break: break-all;
-        }
-        .contact-email:hover { color: var(--purpura); }
-        .contact-email em   { font-style: italic; }
-        .contact-email .sep { font-style: normal; }
-
-        /* ── Closing quote ────────────────────────────────────── */
-        .closing-quote {
-            margin-top: 2rem;
-            padding: 0.85rem 1.2rem;
-            border-left: 3px solid var(--gold);
-            background: var(--bg-secondary);
-            border-radius: 0 4px 4px 0;
-            text-align: left;
-            font-style: italic;
-            color: var(--text-muted);
-            font-size: 0.98rem;
-            line-height: 1.65;
-        }
-        .closing-quote cite {
-            display: block;
-            font-style: normal;
-            font-family: 'Nunito', sans-serif;
-            font-size: 0.7rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-top: 0.4rem;
-            opacity: 0.8;
-        }
-
-        /* ── Footer note ──────────────────────────────────────── */
-        .footer-note {
-            margin-top: 2rem;
-            font-family: 'Nunito', sans-serif;
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            font-style: italic;
-        }
-
-        /* ── Animations ───────────────────────────────────────── */
-        @keyframes pageFadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to   { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ── Responsive ───────────────────────────────────────── */
-        @media (max-width: 480px) {
-            .notice { padding: 2.2rem 1.5rem; }
-        }
-    </style>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
 
-    <main class="notice" role="main" aria-label="Work in progress notice">
+    <a href="main_hall.html" class="navbar-logo" aria-label="Return to Main Hall">
+      Inês da Trindade Abreu <span>✦</span>
+    </a>
 
-        <div class="wax-seal" aria-hidden="true">✦</div>
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="common_room.html" class="active">Common Room</a></li>
+      <li><a href="cabinet_curiosities.html">Cabinet of Curiosities</a></li>
+      <li><a href="bibliotheca.html">Bibliotheca</a></li>
+      <li><a href="scriptorium.html">Scriptorium</a></li>
+      <li><a href="mail_room.html">Mail Room</a></li>
+    </ul>
 
-        <span class="section-label">Notice — temporarily closed for research</span>
+    <div class="navbar-controls">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
 
-        <h1>Work in Progress<br>Coming Soon</h1>
+  </nav>
 
-        <span class="star-cluster" aria-hidden="true">
-            <span class="star-sm">✦</span>
-            <span class="star-lg">✦</span>
-            <span class="star-sm">✦</span>
-        </span>
 
-        <p class="notice-body">
-            Website under maintenance.
-        </p>
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main class="page-content">
 
-        <div class="ornament-divider" aria-hidden="true">✦ ✦ ✦</div>
 
-        <div class="contact-wrap">
-            <span class="contact-label">In the meantime, correspondence is welcome at</span>
-            <a class="contact-email" href="mailto:ines.trindade.abreu@gmail.com">
-                <em>ines</em><span class="sep">.</span><em>trindade</em><span class="sep">.</span><em>abreu</em><span class="sep">@</span><em>gmail</em><span class="sep">.</span><em>com</em>
-            </a>
+    <!-- ── COMMON ROOM HERO ─────────────────────────────────────── -->
+    <section class="inner-page-hero" style="background-image: url('images/common_room.jpg');" aria-labelledby="commonroom-heading">
+
+      <canvas id="network-header"></canvas>
+
+
+      <div class="common-hero-content">
+        <div class="ornament-divider gold-shimmer" aria-hidden="true">
+          <span class="star-sm">✦</span><span class="star-lg">✦</span><span class="star-sm">✦</span>
+        </div>
+        <span class="section-label">The Common Room</span>
+        <h1 id="research-heading">About Me</h1>
+        <p class="subtitle">My journey in physics &amp; beyond.</p>
+        <div class="ornament-divider" aria-hidden="true" style="margin-top: 1.5rem;">
+          <span class="star-sm">✦</span><span class="star-lg">✦</span><span class="star-sm">✦</span>
+        </div>
+      </div>
+
+      <!-- Image attribution — vertical text, lower left -->
+      <p class="hero-attribution">
+        Image source:
+        <a href="https://www.arenaillustration.com/artists/levi-pinfold/harry-potter-and-the-chamber-of-secrets/#gallery-10" target="_blank" rel="noopener noreferrer" class="attr-institution">Arena Illustration</a>
+        —
+        <a href="https://res.cloudinary.com/arenaillustration/image/upload/c_limit,f_auto,q_auto,w_1920/v1620656804/Levi-Pinfold_Harry-Potter-and-the-Chamber-of-Secrets_Slytherin-Common-Room_vey35v.jpg" target="_blank" rel="noopener noreferrer" class="attr-source">Levi Pinfold's Sketch of the Slytherin Common Room</a>
+      </p>
+    </section>
+
+    <!-- ── ACADEMIC BACKGROUND ──────────────────────────────── -->
+    <section class="section" aria-labelledby="background-heading">
+      <div class="container">
+
+        <div class="two-col-narrow">
+
+          <!-- Portrait + tags -->
+          <div class="reveal" style="display: flex; flex-direction: column; align-items: center; gap: 1.4rem; position: sticky; top: calc(var(--nav-height) + 2rem);">
+            <img
+              src="images/wedding.jpeg"
+              alt="Portrait of Inês da Trindade Abreu"
+              class="profile-portrait"
+              width="190" height="190"
+            >
+            <div class="skills-list" style="justify-content: center;">
+              <span class="tag tag-green">Nuclear Physics</span>
+              <span class="tag tag-navy">Network Science</span>
+              <span class="tag tag-purpura">History of Science</span>
+              <span class="tag tag-burgundy">Knowledge Diffusion</span>
+              <span class="tag tag-teal">Radiation Physics</span>
+              <span class="tag tag-gold">Astrophysics</span>
+            </div>
+            <a href="files/inesabreu_resume_2025.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="width: 100%; text-align: center;">
+  <i class="fas fa-file-pdf"></i>&nbsp; Download CV
+</a>
+          </div>
+
+          <!-- Text -->
+          <div class="reveal">
+            <span class="section-label">Academic Background</span>
+            <h2 id="background-heading">Navigating Uncertainties</h2>
+
+            <p class="drop-cap">
+              I grew up in the Lisbon suburbs, always excited by learning — whether in sports,
+              languages, music, or sciences. Teachers often said I would struggle to choose just
+              one path, and true to form, I embraced the challenge by pursuing STEM in high school,
+              despite a natural proclivity for languages and the humanities.
+            </p>
+
+            <h3>To the US… and back again.</h3>
+
+            <p>
+              Discovering astrophysics midway through high school was transformative. Driven to
+              expand my horizons, I participated in the
+              <strong>Fulbright/EducationUSA Competitive College Club</strong> program, in
+              partnership with the Luso-American Foundation for Development, earning admission
+              and a Presidential scholarship to <strong>Hofstra University's Honors College</strong>
+              Class of 2021 in New York. Despite academic success there, practical financial
+              realities brought me back to Portugal and led me to
+              <strong>Técnico Lisboa</strong>, Portugal's leading STEM institute.
+            </p>
+
+            <p>
+              Returning to Portugal brought new opportunities, but also significant personal
+              challenges. My journey has been shaped by struggles with physical and mental health,
+              grief, and the ongoing search for self-knowledge and academic direction. Navigating
+              these obstacles has taught me resilience and helped me clarify my true interests,
+              both in science and beyond.
+            </p>
+
+            <p>
+              I am now wrapping up my <strong>BSc and MS in Engineering Physics</strong>
+              simultaneously. I have focused my degree in nuclear and radiation physics with applications
+              to health sciences, and am currently embarking on my MS thesis, which applies network analysis to the history of science. I am particulary keen on investigating the diffusion of scientific knowledge in the early radioactivity community, and the role of women in a traditionally male-dominated field. I am also deeply interested in the history of science more broadly, and in the ways in which scientific knowledge is produced, disseminated, and preserved across time and space.
+            </p>
+
+            <div class="ornament-divider" aria-hidden="true" style="margin: 2rem 0; text-align: left;">
+              <span class="star-sm">✦</span><span class="star-lg">✦</span><span class="star-sm">✦</span>
+            </div>
+
+            <h3>Beyond the Lab</h3>
+
+            <p>
+              Outside of academia, I have a passion for reading, embroidery, music, and plants.
+              I spend a perhaps unreasonable amount of time thinking about medieval manuscripts
+              and people who died centuries ago, and I have a soft spot for libraries, archives,
+              and all things old and dusty.
+            </p>
+
+            <!-- Interests strip -->
+            <div class="interests-strip">
+              <div class="interest-item">
+                <i class="fas fa-book-open icon"></i>
+                <span>Reading</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-cut icon"></i>
+                <span>Embroidery</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-music icon"></i>
+                <span>Music</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-seedling icon"></i>
+                <span>Plants</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-scroll icon"></i>
+                <span>Manuscripts</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-landmark icon"></i>
+                <span>Archives</span>
+              </div>
+            </div>
+
+          </div>
+
         </div>
 
-        <blockquote class="closing-quote">
-            "If I have seen further, it is by standing on the shoulders of giants."
-            <cite>— Isaac Newton</cite>
+      </div>
+    </section>
+
+
+    <!-- ── TIMELINE ──────────────────────────────────────────── -->
+    <section class="section section-alt" aria-labelledby="timeline-heading">
+      <div class="container">
+
+        <span class="section-label">The Journey</span>
+        <h2 class="section-title" id="timeline-heading">Academic Path</h2>
+
+        <div class="timeline reveal">
+
+          <div class="timeline-item">
+            <div class="timeline-date">2018 – Present</div>
+            <h3>BSc &amp; MS in Engineering Physics</h3>
+            <p>
+              <strong>Instituto Superior Técnico, Universidade de Lisboa</strong><br>
+              Specialising in nuclear and radiation physics, with applications to health sciences. Currently completing both degrees simultaneously, with MS
+              thesis on knowledge diffusion in the radioactivity community pending approval.
+            </p>
+            <div style="margin-top: 0.6rem;">
+              <span class="tag tag-green">Nuclear Physics</span>
+              <!--<span class="tag tag-purpura">History of Science</span>#-->
+              <span class="tag tag-navy">Network Science</span>
+              <span class="tag tag-gold">Applied Physics</span>
+              <span class="tag tag-burgundy">STEM</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2017 – 2018</div>
+            <h3>Honors College — Presidential Scholar</h3>
+            <p>
+              <strong>Hofstra University, New York</strong><br>
+              Admitted on a Presidential scholarship via the Fulbright/EducationUSA Competitive
+              College Club program, in partnership with the Luso-American Foundation for
+              Development. Returned to Portugal due to financial constraints.
+            </p>
+            <div style="margin-top: 0.6rem;">
+              <span class="tag tag-gold">Applied Physics</span>
+              <span class="tag tag-teal">Astrophysics</span>
+              <span class="tag tag-burgundy">STEM</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2014 – 2017</div>
+            <h3>Science &amp; Technology — High School</h3>
+            <p>
+              Pursued STEM despite equal pull towards languages and humanities.
+              Discovery of astrophysics proved transformative and set the course for
+              everything that followed.
+            </p>
+            <div style="margin-top: 0.6rem;">
+              <span class="tag tag-burgundy">STEM</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ── SKILLS ────────────────────────────────────────────── -->
+<section class="section" aria-labelledby="skills-heading">
+  <div class="container">
+
+    <span class="section-label">Toolkit</span>
+    <h2 class="section-title" id="skills-heading">Skills &amp; Expertise</h2>
+
+    <div class="card-grid-2 stagger-children">
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: var(--navy-pale); color: var(--navy);">
+          <i class="fas fa-code"></i>
+        </div>
+        <h3 style="color: var(--navy);">Programming</h3>
+        <div class="skills-list">
+          <span class="tag tag-navy">Python</span>
+          <span class="tag tag-navy">C</span>
+          <span class="tag tag-navy">HTML &amp; CSS</span>
+          <span class="tag tag-navy">JavaScript</span>
+          <span class="tag tag-navy">LaTeX</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: var(--bg-secondary); color: var(--green-dark); border: 1px solid var(--green-mid);">
+          <i class="fas fa-flask"></i>
+        </div>
+        <h3 style="color: var(--green-dark);">Software &amp; Lab</h3>
+        <div class="skills-list">
+          <span class="tag tag-green">PyMca</span>
+          <span class="tag tag-green">LTSpice</span>
+          <span class="tag tag-green">ROOT</span>
+          <span class="tag tag-green">Radiation Detection</span>
+          <span class="tag tag-green">XRF Analysis</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: var(--purpura-pale); color: var(--purpura);">
+          <i class="fas fa-microscope"></i>
+        </div>
+        <h3 style="color: var(--purpura);">Research</h3>
+        <div class="skills-list">
+          <span class="tag tag-purpura">Network Analysis</span>
+          <span class="tag tag-purpura">History of Science</span>
+          <span class="tag tag-purpura">Academic Writing</span>
+          <span class="tag tag-purpura">Data Visualisation</span>
+          <span class="tag tag-purpura">Citation Analysis</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: var(--burgundy-pale); color: var(--burgundy);">
+          <i class="fas fa-language"></i>
+        </div>
+        <h3 style="color: var(--burgundy);">Languages</h3>
+        <div class="skills-list">
+          <span class="tag tag-burgundy">Portuguese <em style="font-size:0.7em;">(Native)</em></span>
+          <span class="tag tag-burgundy">English <em style="font-size:0.7em;">(Fluent)</em></span>
+          <span class="tag tag-burgundy">Spanish <em style="font-size:0.7em;">(Intermediate)</em></span>
+          <span class="tag tag-burgundy">French <em style="font-size:0.7em;">(Basic)</em></span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: rgba(201,168,76,0.12); color: var(--gold-dark);">
+         <i class="fas fa-compass"></i>
+        </div>
+        <h3 style="color: var(--gold-dark);">Autodidacta</h3>
+        <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.8rem; font-style: italic;">
+            Self-directed explorations
+        </p>
+        <div class="skills-list">
+          <span class="tag tag-gold">Network Science</span>
+          <span class="tag tag-gold">Epigenetics</span>
+          <span class="tag tag-gold">History of Medicine</span>
+          <span class="tag tag-gold">Medieval Studies</span>
+          <span class="tag tag-gold">History of Science</span>
+          <!--<span class="tag tag-gold">Alchemy</span>-->
+        </div>
+      </div>
+
+
+      <div class="card reveal">
+        <div class="card-icon" style="background: rgba(42,107,107,0.10); color: var(--teal);">
+          <i class="fas fa-users"></i>
+        </div>
+        <h3 style="color: var(--teal);">Soft Skills</h3>
+        <div class="skills-list">
+          <span class="tag tag-teal">Scientific Communication</span>
+          <span class="tag tag-teal">Cross-disciplinary Thinking</span>
+          <span class="tag tag-teal">Resilience</span>
+          <span class="tag tag-teal">Independent Research</span>
+          <span class="tag tag-teal">Science Outreach</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- ── CLOSING QUOTE ────────────────────────────────────── -->
+    <section class="section section-alt">
+      <div class="container" style="max-width: 860px;">
+        <blockquote class="iluminura-border reveal">
+          "The most beautiful thing we can experience is the mysterious. It is the source
+          of all true art and science."
+          <br><br>
+          <strong>— Albert Einstein</strong>
         </blockquote>
+      </div>
+    </section>
 
-        <p class="footer-note">© <span id="year"></span> Inês da Trindade Abreu &nbsp;·&nbsp; Back soon.</p>
 
-    </main>
+  </main>
 
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-        const toggle = document.getElementById('theme-toggle');
-        const html   = document.documentElement;
-        const saved  = localStorage.getItem('theme') || 'light';
-        html.setAttribute('data-theme', saved);
-        toggle.textContent = saved === 'dark' ? '☀️' : '🌙';
-        toggle.addEventListener('click', () => {
-            const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-            html.setAttribute('data-theme', next);
-            localStorage.setItem('theme', next);
-            toggle.textContent = next === 'dark' ? '☀️' : '🌙';
-        });
-    </script>
+
+  <!-- ============================================================
+       SCROLL-TO-TOP BUTTON
+       ============================================================ -->
+  <button id="scroll-top" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="footer-inner">
+
+      <span class="footer-logo">Inês da Trindade Abreu <span style="color: var(--gold);">✦</span></span>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="common_room.html">Common Room</a>
+        <a href="cabinet_curiosities.html">Cabinet of Curiosities</a>
+        <a href="bibliotheca.html">Bibliotheca</a>
+        <a href="scriptorium.html">Scriptorium</a>
+        <a href="mail_room.html">Mail Room</a>
+      </nav>
+
+    </div>
+    <p class="footer-copy">
+      © <span id="footer-year"></span> Inês da Trindade Abreu · Fueled by curiosity and caffeine.
+    </p>
+  </footer>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/main.js" defer></script>
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>

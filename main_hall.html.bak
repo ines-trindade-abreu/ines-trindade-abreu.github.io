@@ -1,378 +1,49 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal website of Inês da Trindade Abreu — graduate researcher in physics and history of science.">
-
-  <title>The Main Hall — Inês da Trindade Abreu</title>
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/logo.png">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inês da Trindade Abreu</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" href="css/css.css">
 </head>
 
-<body>
+<body class="bg-bubble">
 
-  <!-- ============================================================
-       NAVIGATION
-       ============================================================ -->
-  <nav class="navbar" role="navigation" aria-label="Main navigation">
-
-    <a href="main_hall.html" class="navbar-logo" aria-label="Return to Main Hall">
-      Inês da Trindade Abreu <span>✦</span>
-    </a>
-
-    <ul class="navbar-links" id="navbar-links">
-      <li><a href="common_room.html"">Common Room</a></li>
-      <li><a href="cabinet_curiosities.html">Cabinet of Curiosities</a></li>
-      <li><a href="bibliotheca.html">Bibliotheca</a></li>
-      <li><a href="scriptorium.html">Scriptorium</a></li>
-      <li><a href="mail_room.html">Mail Room</a></li>
-    </ul>
-
-    <div class="navbar-controls">
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-        <i class="fas fa-moon"></i>
-      </button>
-      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-links">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+    <!-- Navigation -->
+    <div class="nav">
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+            <li><a href="research.html"><i class="fas fa-atom"></i> Research & Interests</a></li>
+            <li><a href="portfolio.html"><i class="fas fa-folder-open"></i> Portfolio</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
     </div>
 
-  </nav>
-
-
-  <!-- ============================================================
-       MAIN CONTENT
-       ============================================================ -->
-  <main class="page-content">
-
-
-    <!-- ── HERO ─────────────────────────────────────────────── -->
-    <section class="hero-index" aria-labelledby="hero-heading">
-
-      <div class="ornament-divider gold-shimmer" aria-hidden="true">
-        <span class="star-sm">✦</span><span class="star-lg">✦</span><span class="star-sm">✦</span>
-      </div>
-
-      <span class="section-label">Welcome!</span>
-      <h1 id="hero-heading">Inês da Trindade Abreu</h1>
-
-      <p class="hero-tagline">
-        Graduate researcher in physics &amp; history of science.<br>
-        <em>Nuclear physics, network science, and the long history of ideas.</em>
-      </p>
-
-      <div class="hero-cta">
-        <a href="research.html" class="btn btn-primary">
-          <i class="fas fa-flask"></i>&nbsp; Enter the Cabinet
-        </a>
-        <a href="bibliotheca.html" class="btn btn-outline">
-          <i class="fas fa-book-open"></i>&nbsp; Visit the Bibliotheca
-        </a>
-      </div>
-
-      <div class="ornament-divider" aria-hidden="true" style="margin-top: 3rem;">
-        <span class="star-sm">✦</span><span class="star-lg">✦</span><span class="star-sm">✦</span>
-      </div>
-
-      <!-- Image attribution -->
-      <p class="hero-attribution">
-        Image source:
-        <a
-          href="https://library.medicine.yale.edu/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="attr-institution"
-        >Harvey Cushing/John Hay Whitney Medical Library</a>
-        —
-        <a
-          href="https://library.medicine.yale.edu/wp-content/uploads/2025/03/manuscript.jpg"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="attr-source"
-        >Medieval Manuscripts</a>
-      </p>
-
-    </section>
-
-
-    <!-- ROOM NAVIGATION -->
-<section class="section" aria-labelledby="rooms-heading">
-  <div class="container">
-    <span class="section-label">The Manor</span>
-    <h2 class="section-title" id="rooms-heading">
-      Choose Your Room
-      <span class="star-cluster" aria-hidden="true">
-        <span class="star-sm"></span><span class="star-lg"></span><span class="star-sm"></span>
-      </span>
-    </h2>
-    <nav class="hall-nav-grid stagger-children" aria-label="Room navigation">
-
-      <!-- Common Room -->
-      <a href="common_room.html" class="hall-nav-card">
-        <div class="hall-nav-card-bg" style="background-image: url(images/common_room.jpg)"></div>
-        <div class="hall-nav-card-overlay"></div>
-        <div class="hall-nav-card-content">
-          <h3>Common Room</h3>
-          <p>About me and my journey thus far.</p>
-        </div>
-      </a>
-
-      <!-- Cabinet of Curiosities -->
-      <a href="cabinet_curiosities.html" class="hall-nav-card">
-        <div class="hall-nav-card-bg" style="background-image: url(images/cabinet_curiosities.jpg)"></div>
-        <div class="hall-nav-card-overlay"></div>
-        <div class="hall-nav-card-content">
-          <h3>Cabinet of Curiosities</h3>
-          <p>My research and scientific interests.</p>
-        </div>
-      </a>
-
-      <!-- Bibliotheca -->
-      <a href="bibliotheca.html" class="hall-nav-card">
-        <div class="hall-nav-card-bg" style="background-image: url(images/bibliotheca.jpeg)"></div>
-        <div class="hall-nav-card-overlay"></div>
-        <div class="hall-nav-card-content">
-          <h3>Bibliotheca</h3>
-          <p>The Library — Publications, articles and written work.</p>
-        </div>
-      </a>
-
-      <!-- Scriptorium -->
-      <a href="scriptorium.html" class="hall-nav-card">
-        <div class="hall-nav-card-bg" style="background-image: url(images/scriptorium.jpg)"></div>
-        <div class="hall-nav-card-overlay"></div>
-        <div class="hall-nav-card-content">
-          <h3>Scriptorium</h3>
-          <p>The Workshop — Projects and freelance work.</p>
-        </div>
-      </a>
-
-      <!-- Mail Room -->
-      <a href="mail_room.html" class="hall-nav-card">
-        <div class="hall-nav-card-bg" style="background-image: url(images/mail_room.jpg)"></div>
-        <div class="hall-nav-card-overlay"></div>
-        <div class="hall-nav-card-content">
-          <h3>Mail Room</h3>
-          <p>Ways to get in touch.</p>
-        </div>
-      </a>
-
-    </nav>
-  </div>
-</section>
-
-
-
-    <!-- ── BRIEF INTRODUCTION ───────────────────────────────── -->
-    <section class="section section-alt" aria-labelledby="intro-heading">
-      <div class="container">
-
-        <div class="two-col-narrow">
-
-          <!-- Portrait -->
-          <div class="reveal" style="display: flex; flex-direction: column; align-items: center; gap: 1.2rem;">
-            <img
-              src="images/wedding.jpeg"
-              alt="Portrait of Inês da Trindade Abreu"
-              class="profile-portrait"
-              width="190" height="190"
-            >
-            <div class="skills-list" style="justify-content: center;">
-              <span class="tag tag-green">Nuclear Physics</span>
-              <span class="tag tag-navy">Network Science</span>
-              <span class="tag tag-purpura">History of Science</span>
-              <span class="tag tag-burgundy">Knowledge Diffusion</span>
-            </div>
-          </div>
-
-          <!-- Text -->
-          <div class="reveal">
-            <span class="section-label">In Brief</span>
-            <h2 id="intro-heading">A Wanderer Between Disciplines</h2>
-
-            <p class="drop-cap">
-              I am a graduate student in <strong>Physics</strong> at <strong>Técnico Lisboa</strong>,
-              currently wrapping up both my BSc and my MS in Engineering Physics. Albeit unconventional,
-              my academic journey blends hands-on laboratory work, computational analysis and simulation,
-              and theoretical research.
-            </p>
-
-            <p>
-              I'm currently working at the intersection of nuclear physics and network science, to
-              investigate how knowledge diffuses through scholarly networks. My work concerns how
-              knowledge is made, transmitted, and transformed, particularly in the context of women
-              in science and their struggle to be recognized as full members of the scientific community.
-            </p>
-
-            <p>
-              Alongside my research, I write code as a freelance web developer, read a lot of books
-              on a variety of subjects, travel way too little to my heart's content, and spend a perhaps
-              unreasonable amount of time thinking about medieval manuscripts and people who died
-              centuries ago. I have a soft spot for libraries, archives, and all things old and dusty,
-              and I am fascinated by the history of science and the evolution of scientific ideas.
-            </p>
-
-            <div style="margin-top: 1.5rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-              <a href="common_room.html" class="btn btn-ghost">
-                <i class="fas fa-user"></i>&nbsp; More about me
-              </a>
-              <a href="mail_room.html" class="btn btn-ghost">
-                <i class="fas fa-envelope"></i>&nbsp; Get in touch
-              </a>
-            </div>
-          </div>
-
+<!-- Main Container -->
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Contact</h1>
         </div>
 
-      </div>
-    </section>
-
-
-    <!-- ── RECENT HIGHLIGHTS ────────────────────────────────── -->
-    <section class="section" aria-labelledby="highlights-heading">
-      <div class="container">
-
-        <span class="section-label">Latest</span>
-        <h2 class="section-title" id="highlights-heading">Recent Work</h2>
-
-        <div class="card-grid stagger-children">
-
-          <article class="card card-ornament reveal">
-            <div class="card-icon" style="background: var(--navy-pale); color: var(--navy);">
-              <i class="fas fa-atom"></i>
+        <!-- About Content -->
+        <div class="content-section">
+            <p>You can reach me via my university e-mail <a href="mailto: ines.trindade.pontes@tecnico.ulisboa.pt">here</a>. You can also find me on LinkedIn and ORCID through the icons below.</p>
+            
+            <div class="social-links">
+                <a href="https://orcid.org/your-id" target="_blank" title="ORCID"><i class="fab fa-orcid"></i></a>
+                <a href="https://www.linkedin.com/in/inestrindadeabreu/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
-            <div class="research-meta">
-              <span class="research-status status-active">Active</span>
-              <span class="tag tag-green">Nuclear Physics</span>
-            </div>
-            <h3>Manhattan Project</h3>
-            <p>
-              Series of articles on the Manhattan Project, exploring the scientific, social, and
-              political dimensions of this pivotal moment in history. Currently being published in
-              the Nuclear Vision Portugal newsletter and available on this website as well.
-            </p>
-            <div style="margin-top: 1rem;">
-              <a href="bibliotheca.html" class="btn btn-ghost" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
-                See in Bibliotheca <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-ornament reveal">
-            <div class="card-icon" style="background: var(--purpura-pale); color: var(--purpura);">
-              <i class="fas fa-project-diagram"></i>
-            </div>
-            <div class="research-meta">
-              <span class="research-status status-active">Active</span>
-              <span class="tag tag-purpura">History of Science</span>
-            </div>
-            <h3>MSc Thesis — Knowledge Diffusion</h3>
-            <p>
-              "At the Origin Node: A Temporal Network Analysis of Knowledge Diffusion in the
-              Radioactivity Community, 1898–1938" — an investigation of the diffusion of scientific
-              knowledge through citation networks, with a particular focus on the role of Mme. Curie.
-            </p>
-            <div style="margin-top: 1rem;">
-              <a href="bibliotheca.html" class="btn btn-ghost" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
-                See in Bibliotheca <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-ornament reveal">
-            <div class="card-icon" style="background: var(--burgundy-pale); color: var(--burgundy);">
-              <i class="fas fa-scroll"></i>
-            </div>
-            <div class="research-meta">
-              <span class="research-status status-completed">Completed</span>
-              <span class="tag tag-burgundy">Nuclear Physics</span>
-            </div>
-            <h3>History of Uranium</h3>
-            <p>
-              A two-part article series on the history of uranium, from its discovery to its role
-              in the development of nuclear energy and weapons. Published in the Nuclear Vision
-              Portugal newsletter and available on this website as well.
-            </p>
-            <div style="margin-top: 1rem;">
-              <a href="bibliotheca.html" class="btn btn-ghost" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
-                See in Bibliotheca <i class="fas fa-arrow-right"></i>
-              </a>
-            </div>
-          </article>
-
         </div>
-
-      </div>
-    </section>
-
-
-    <!-- ── CLOSING QUOTE ────────────────────────────────────── -->
-    <section class="section section-alt">
-      <div class="container" style="max-width: 860px;">
-        <blockquote class="iluminura-border reveal">
-          "If I have seen further, it is by standing on the shoulders of giants."
-          <br><br>
-          <strong>— Isaac Newton</strong>
-        </blockquote>
-      </div>
-    </section>
-
-
-  </main>
-
-
-  <!-- ============================================================
-       SCROLL-TO-TOP BUTTON
-       ============================================================ -->
-  <button id="scroll-top" aria-label="Scroll to top" title="Back to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer>
-    <div class="footer-inner">
-
-      <span class="footer-logo">Inês da Trindade Abreu <span style="color: var(--gold);">✦</span></span>
-
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="common_room.html">Common Room</a>
-        <a href="research.html">Cabinet of Curiosities</a>
-        <a href="bibliotheca.html">Bibliotheca</a>
-        <a href="scriptorium.html">Scriptorium</a>
-        <a href="mail_room.html">Mail Room</a>
-      </nav>
-
     </div>
-    <p class="footer-copy">
-      © <span id="footer-year"></span> Inês da Trindade Abreu · Fueled by curiosity and caffeine.
-    </p>
-  </footer>
 
 
-  <!-- ============================================================
-       SCRIPTS
-       ============================================================ -->
-  <script src="js/main.js" defer></script>
-  <script>
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
-  </script>
-
+<!-- Image Credit -->
+    <div class="image-credit">
+        © <a href="https://esahubble.org/images/heic1608a/" target="_blank">NASA, ESA/Hubble <br> and the Hubble Heritage Team</a>
+    </div>
 </body>
 </html>

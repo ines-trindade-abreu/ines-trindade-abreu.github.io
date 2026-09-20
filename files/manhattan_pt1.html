@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="<!-- One-sentence description of the article -->">
+  <title><!-- Article Title --> — Inês da Trindade Abreu</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+
+    <a href="../index.html" class="navbar-logo" aria-label="Return to Main Hall">
+      Inês da Trindade Abreu <span>✦</span>
+    </a>
+
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="../about.html">Common Room</a></li>
+      <li><a href="../research.html">Cabinet of Curiosities</a></li>
+      <li><a href="../bibliotheca.html" class="active">Bibliotheca</a></li>
+      <li><a href="../scriptorium.html">Scriptorium</a></li>
+      <li><a href="../contact.html">Mail Room</a></li>
+    </ul>
+
+    <div class="navbar-controls">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </nav>
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main class="page-content">
+
+
+    <!-- ── ARTICLE HERO ─────────────────────────────────────── -->
+    <header class="article-hero" aria-labelledby="article-title">
+
+      <!-- Breadcrumb back link -->
+      <a href="../bibliotheca.html" class="article-back">
+        <i class="fas fa-arrow-left"></i>&nbsp; Back to Bibliotheca
+      </a>
+
+      <!-- Category label -->
+      <span class="section-label">
+        <!-- e.g. "Newsletter · Nuclear Vision Portugal"  or  "Academic Essay · Técnico Lisboa" -->
+      </span>
+
+      <h1 id="article-title"><!-- Article Title --></h1>
+
+      <!-- Subtitle / deck — italic, Crimson Pro -->
+      <p class="article-deck">
+        <em><!-- Subtitle or brief deck sentence --></em>
+      </p>
+
+      <!-- Metadata row -->
+      <div class="article-meta">
+        <span><i class="fas fa-user" aria-hidden="true"></i>&nbsp; Inês da Trindade Abreu</span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+        <span><i class="fas fa-calendar-alt" aria-hidden="true"></i>&nbsp; <!-- Month Year, e.g. October 2024 --></span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+        <!-- Optional: series indicator -->
+        <span><!-- e.g. "Part I of II" or "Series: The Manhattan Project" --></span>
+      </div>
+
+      <!-- Tags -->
+      <div class="skills-list" style="justify-content: center; margin-top: 1rem;">
+        <span class="tag tag-green"><!-- Tag 1 --></span>
+        <span class="tag tag-navy"><!-- Tag 2 --></span>
+        <!-- add/remove as needed -->
+      </div>
+
+    </header>
+
+
+    <!-- ── ARTICLE BODY ──────────────────────────────────────── -->
+    <article class="article-body">
+
+      <!--
+        WRITING GUIDE:
+        ─────────────────────────────────────────────────────────
+        • First <p> should have class="drop-cap" for the decorative initial
+        • Use <h2> for major sections, <h3> for subsections
+        • Use <blockquote class="iluminura-border"> for quotes or key excerpts
+        • Use <div class="article-section-break" aria-hidden="true">✦ ✦ ✦</div>
+          between major sections instead of <hr>
+        • Use <em> for titles of works, foreign terms, emphasis
+        • Use <strong> sparingly, for genuinely key terms
+        • Footnotes: use <sup><a href="#fn-1" id="ref-1">[1]</a></sup> inline,
+          then a <section class="article-footnotes"> at the bottom (see below)
+        ─────────────────────────────────────────────────────────
+      -->
+
+      <p class="drop-cap">
+        <!-- Opening paragraph. The first letter will be styled as a large drop cap. -->
+      </p>
+
+      <p><!-- Second paragraph --></p>
+
+
+      <!-- ── Example section break ──────────────────────────── -->
+      <div class="article-section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+
+      <h2><!-- Section heading --></h2>
+
+      <p><!-- Section body --></p>
+
+
+      <!-- ── Example pull quote ────────────────────────────── -->
+      <blockquote class="iluminura-border">
+        <!-- A key quote or excerpt. Attribute with <strong>— Name</strong> if external. -->
+      </blockquote>
+
+
+      <h2><!-- Another section heading --></h2>
+
+      <p><!-- Body --></p>
+
+      <div class="article-section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+
+      <!-- ── FOOTNOTES (remove block if none) ──────────────── -->
+      <section class="article-footnotes" aria-label="Footnotes">
+        <h3>Notes</h3>
+        <ol>
+          <li id="fn-1">
+            <!-- Footnote text. -->
+            <a href="#ref-1" aria-label="Return to reference 1">↩</a>
+          </li>
+        </ol>
+      </section>
+
+
+      <!-- ── CITATION ──────────────────────────────────────── -->
+      <section class="article-citation-block" aria-label="How to cite">
+        <span class="section-label">Cite this work</span>
+        <p class="pub-citation">
+          Abreu, I. T. (<!-- Year -->). <em><!-- Title. --></em>
+          <!-- Venue, e.g. Nuclear Vision Portugal Newsletter. / Course essay, [Course], Instituto Superior Técnico. -->
+        </p>
+      </section>
+
+
+      <!-- ── BOTTOM NAVIGATION ─────────────────────────────── -->
+      <nav class="article-footer-nav" aria-label="Article navigation">
+
+        <a href="<!-- prev article url or ../bibliotheca.html -->" class="btn btn-ghost" style="font-size: 0.83rem;">
+          <i class="fas fa-arrow-left"></i>&nbsp; <!-- Previous article title or "Back to Bibliotheca" -->
+        </a>
+
+        <a href="../bibliotheca.html" class="btn btn-ghost" style="font-size: 0.83rem;">
+          <i class="fas fa-book-open"></i>&nbsp; All Scripta
+        </a>
+
+        <!-- Remove the "next" button if this is the last in a series -->
+        <a href="<!-- next article url -->" class="btn btn-ghost" style="font-size: 0.83rem;">
+          <!-- Next article title --> &nbsp;<i class="fas fa-arrow-right"></i>
+        </a>
+
+      </nav>
+
+    </article>
+
+
+  </main>
+
+
+  <!-- ============================================================
+       SCROLL-TO-TOP
+       ============================================================ -->
+  <button id="scroll-top" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Inês da Trindade Abreu <span style="color: var(--gold);">✦</span></span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../about.html">Common Room</a>
+        <a href="../research.html">Cabinet of Curiosities</a>
+        <a href="../bibliotheca.html">Bibliotheca</a>
+        <a href="../scriptorium.html">Scriptorium</a>
+        <a href="../contact.html">Mail Room</a>
+      </nav>
+    </div>
+    <p class="footer-copy">
+      © <span id="footer-year"></span> Inês da Trindade Abreu · Fueled by tea and curiosity.
+    </p>
+  </footer>
+
+
+  <script src="../js/main.js" defer></script>
+  <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

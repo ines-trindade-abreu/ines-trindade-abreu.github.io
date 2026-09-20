@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cabinet of Curiosities — Research and scientific interests of Inês da Trindade Abreu, graduate researcher in nuclear physics and history of science.">
+  <title>Cabinet of Curiosities — Inês da Trindade Abreu</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/coat_of_arms.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="main_hall.html" class="navbar-logo" aria-label="Return to Main Hall">
+      Inês da Trindade Abreu <span>✦</span>
+    </a>
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="common_room.html">Common Room</a></li>
+      <li><a href="cabinet_curiosities.html" class="active">Cabinet of Curiosities</a></li>
+      <li><a href="bibliotheca.html">Bibliotheca</a></li>
+      <li><a href="scriptorium.html">Scriptorium</a></li>
+      <li><a href="mail_room.html">Mail Room</a></li>
+    </ul>
+    <div class="navbar-controls">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main class="page-content">
+
+
+    <!-- ── CABINET HERO ─────────────────────────────────────── -->
+    <section class="inner-page-hero" style="background-image: url('images/cabinet_curiosities.jpg');" aria-labelledby="cabinet-heading">
+
+      <canvas id="network-header"></canvas>
+
+
+      <div class="cabinet-hero-content">
+        <div class="ornament-divider gold-shimmer" aria-hidden="true">
+          <span class="star-sm">✦</span>
+          <span class="star-lg">✦</span>
+          <span class="star-sm">✦</span>
+        </div>
+
+        <span class="section-label">Research</span>
+        <h1 id="research-heading">Cabinet of Curiosities</h1>
+        
+        <p class="subtitle">Nuclear physics, network science, and the long history of ideas.</p>
+
+        <div class="ornament-divider" aria-hidden="true" style="margin-top: 1.5rem;">
+
+          <span class="star-sm">✦</span>
+          <span class="star-lg">✦</span>
+          <span class="star-sm">✦</span>
+        </div>
+      </div>
+
+      <!-- Image attribution — vertical text, lower left -->
+      <p class="hero-attribution">
+        Image source:
+        <a href="https://www.biodiversitylibrary.org/page/47563651#page/8/mode/1up" target="_blank" rel="noopener noreferrer" class="attr-institution">Ferrante Imperato's Dell'Historia Naturale (1599)</a>
+        —
+        <a href="https://en.wikipedia.org/wiki/Cabinet_of_curiosities#/media/File:RitrattoMuseoFerranteImperato.jpg" target="_blank" rel="noopener noreferrer" class="attr-source">Earliest Engraving of a Natural History Cabinet</a>
+      </p>
+
+    </section>
+
+
+    <!-- ── RESEARCH OVERVIEW ────────────────────────────────── -->
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="container">
+
+        <span class="section-label">The Collection</span>
+        <h2 class="section-title" id="overview-heading">
+          What Lives Here
+          <span class="star-cluster" aria-hidden="true">
+            <span class="star-sm"></span><span class="star-lg"></span><span class="star-sm"></span>
+          </span>
+        </h2>
+
+        <div class="two-col-narrow">
+
+          <div class="reveal">
+            <p class="drop-cap">
+              This cabinet holds curious endeavours, unfinished research, and uncategorizable ideas and thoughts. My research
+              sits at the boundary between the exact sciences and the humanities — between the nucleus
+              of an atom and the network of people who first named it, measured it, and argued over
+              what it meant.
+            </p>
+            <p>
+              At Técnico Lisboa I have built a foundation in nuclear and radiation physics, with a
+              particular interest in their applications to health and environmental sciences. In
+              parallel, I have found myself increasingly drawn to the history and sociology of
+              science: how knowledge is produced, who gets credit, and how ideas travel through
+              communities of scholars across time.
+            </p>
+            <p>
+              My MS thesis attempts to bridge these two worlds, applying network analysis to the
+              early radioactivity community — a moment in history when the discipline was being
+              invented, the rules were still being written, and some of the most important
+              contributors were women navigating a deeply unequal field, stacked against them.
+            </p>
+          </div>
+
+          <div class="reveal" style="display: flex; flex-direction: column; gap: 0.9rem;">
+
+            <div class="card" style="border-left: 4px solid var(--green-dark);">
+              <div class="card-icon" style="background: var(--bg-secondary); color: var(--green-dark); border: 1px solid var(--green-mid);">
+                <i class="fas fa-atom"></i>
+              </div>
+              <h3 style="color: var(--green-dark);">Nuclear &amp; Radiation Physics</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">Radioactive decay, radiation detection, dosimetry and applications to health and environmental sciences.</p>
+              <div class="skills-list" style="margin-top: 0.6rem;">
+                <span class="tag tag-green">Radiation Physics</span>
+                <span class="tag tag-green">Nuclear Physics</span>
+              </div>
+            </div>
+
+            <div class="card" style="border-left: 4px solid var(--purpura);">
+              <div class="card-icon" style="background: var(--purpura-pale); color: var(--purpura);">
+                <i class="fas fa-project-diagram"></i>
+              </div>
+              <h3 style="color: var(--navy);">Network Science</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">Temporal citation networks, community detection, knowledge diffusion models, and bibliometric analysis applied to scholarly communities.</p>
+              <div class="skills-list" style="margin-top: 0.6rem;">
+                <span class="tag tag-navy">Network Science</span>
+                <span class="tag tag-navy">Graph Theory</span>
+              </div>
+            </div>
+
+            <div class="card" style="border-left: 4px solid var(--teal);">
+              <div class="card-icon" style="background: rgba(42,107,107,0.10); color: var(--teal);">
+                <i class="fas fa-scroll"></i>
+              </div>
+              <h3 style="color: var(--teal);">History of Science</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">Knowledge production and dissemination, the early radioactivity community, women in science, and the sociology of scientific fields.</p>
+              <div class="skills-list" style="margin-top: 0.6rem;">
+                <span class="tag tag-teal">History of Science</span>
+                <span class="tag tag-teal">Philosophy of Science</span>
+                <span class="tag tag-purpura">Women in STEM</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ── MSC THESIS ────────────────────────────────────────── -->
+    <section class="section section-alt" aria-labelledby="thesis-heading">
+
+      <!-- particles canvas — fills section background -->
+      <div id="particles-js"></div>
+
+      <div class="container" style="position: relative; z-index: 1;">
+
+        <span class="section-label">Current Work</span>
+        <h2 class="section-title" id="thesis-heading">MS Thesis</h2>
+
+        <div class="card reveal" style="max-width: 860px; margin: 0 auto;">
+          <div style="display: flex; align-items: flex-start; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 1.4rem;">
+            <div class="card-icon" style="background: var(--purpura-pale); color: var(--purpura); flex-shrink: 0;">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+              <div class="research-meta">
+                <span class="research-status status-active">Active</span>
+                <span class="tag tag-navy">Network Science</span>
+                <span class="tag tag-teal">History of Science</span>
+                <span class="tag tag-green">Nuclear Physics</span>
+                <span class="tag tag-navy">Graph Theory</span>
+                <span class="tag tag-purpura">Women in STEM</span>
+              </div>
+              <h3 style="margin-top: 0.6rem; font-size: 1.15rem; color: var(--purpura); line-height: 1.4;">
+                "At the Origin Node: A Temporal Network Analysis of Knowledge Diffusion
+                in the Radioactivity Community, 1898–1938"
+              </h3>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem; font-family: var(--font-ui);">
+                MS in Engineering Physics · Instituto Superior Técnico, Universidade de Lisboa · Pending approval
+              </p>
+            </div>
+          </div>
+
+          <div class="iluminura-border" style="padding: 1rem 1.2rem; margin-bottom: 1.4rem;">
+            <p style="margin: 0; font-style: italic; color: var(--text-secondary); font-size: 0.95rem;">
+              How does a scientific claim — born in a single laboratory, authored by a single researcher — travel through a community of scholars, institutions, and communication channels until it becomes an accepted fact of physics? Who are the gatekeepers, the bridges, and the early adopters — and what role did gender play in determining who was cited, who was credited, and who was forgotten? What happens when that same knowledge escapes the scientific network and diffuses into commercial and industrial spaces stripped of its epistemic safeguards — and who bears the cost when it does? And what does the structure of a historical communication network reveal about power, when the very channels that validated one woman's science were used to suppress the evidence of thousands of others?
+            </p>
+          </div>
+
+          <p>
+            This thesis constructs and analyses a temporal communication network of the early radioactivity community between 1898 and 1938 — from Becquerel's discovery through to the onset of nuclear fission — with Marie Curie as both its central node and its most revealing case study. By combining computational network analysis (centrality measures, community detection, diffusion modelling) with history of science, science and technology studies, and feminist science scholarship, the work traces how radioactive knowledge was simultaneously institutionalized as rigorous physics and exploited as commercial spectacle, while the women most exposed to its dangers — the Radium Girls — were systematically denied the credibility that Curie herself had spent a career fighting to establish. Drawing on digitised correspondence archives, bibliometric data, Nobel committee records, and industrial legal documents, this thesis argues that Curie's story is not one of triumphant genius overcoming adversity: it is a case study in how credibility, gender, and institutional power shape what counts as scientific knowledge, who gets to make it, and what happens when that knowledge diffuses unevenly through society.
+          </p>
+
+          <div style="margin-top: 1.2rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+            <a href="bibliotheca.html" class="btn btn-outline" style="font-size: 0.85rem;">
+              <i class="fas fa-book-open"></i>&nbsp; See in Bibliotheca
+            </a>
+            <a href="mail_room.html" class="btn btn-ghost" style="font-size: 0.85rem;">
+              <i class="fas fa-envelope"></i>&nbsp; Enquire
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="particles-attribution">
+       Particle animation by <a href="https://github.com/VincentGarreau/particles.js" target="_blank" rel="noopener noreferrer">Vincent Garreau</a>
+      </p>
+    </section>
+
+
+    <!-- ── OTHER RESEARCH INTERESTS ──────────────────────────── -->
+    <section class="section" aria-labelledby="interests-heading">
+      <div class="container">
+
+        <span class="section-label">Also in the Cabinet</span>
+        <h2 class="section-title" id="interests-heading">Other Interests</h2>
+
+        <div class="card-grid-2 stagger-children">
+
+          <article class="card card-ornament reveal">
+            <div class="card-icon" style="background: var(--navy-pale); color: var(--navy);">
+              <i class="fas fa-atom"></i>
+            </div>
+            <div class="research-meta">
+              <span class="research-status status-active">Active</span>
+              <span class="tag tag-green">Nuclear Physics</span>
+              <span class="tag tag-green">Radiation Physics</span>
+              <span class="tag tag-teal">History of Science</span>
+
+            </div>
+            <h3>The Manhattan Project</h3>
+            <p>
+              An exploration of the scientific, social, and political dimensions of the Manhattan Project — the wartime programme that produced the first atomic weapons and irrevocably shaped the twentieth century. This investigation resulted in a series of four articles that are being published in the <em>Nuclear Vision Portugal</em> private newsletter and are made available, with permission, in the Bibliotheca as soon as they are released.
+            </p>
+            <div style="margin-top: 1rem;">
+              <a href="bibliotheca.html" class="btn btn-ghost" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                Read in Bibliotheca <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-ornament reveal">
+            <div class="card-icon" style="background: rgba(107,45,107,0.10); color: var(--purpura);">
+              <i class="fas fa-venus"></i>
+            </div>
+            <div class="research-meta">
+              <span class="research-status status-active">Active</span>
+              <span class="tag tag-purpura">Women in STEM</span>
+              <span class="tag tag-teal">History of Science</span>
+            </div>
+            <h3>Women in Science</h3>
+            <p>
+              A sustained interest in the women who contributed to the early and modern science — their roles and institutional positions, their ideas, workflow and results, their erasure and partial recovery in the historical record.
+              I have a particular interest in the early radioactivity community, which was one of the few scientific spaces where women conquered the right to participate as full members of the research process, and where they made some of the most important contributions to the field. This interest is reflected in my MS thesis, but also in a number of smaller projects that are still in development.
+            </p>
+          </article>
+
+          <article class="card card-ornament reveal">
+            <div class="card-icon" style="background: var(--bg-secondary); color: var(--green-dark); border: 1px solid var(--green-mid);">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <div class="research-meta">
+              <span class="research-status status-forthcoming">Interest</span>
+              <span class="tag tag-green">Radiation Physics</span>
+              <span class="tag tag-gold">Health Sciences</span>
+            </div>
+            <h3>Radiation &amp; Health Applications</h3>
+            <p>
+              Applications of nuclear and radiation physics to health, particularly oncology and radiological protection. This includes the physics of radiation interactions with matter, their uses in therapy and diagnostics, and their biological effects, as well as the social and ethical dimensions of radiation use in medicine. A focus area of my MS curriculum at Técnico, and a personal interest of mine.
+            </p>
+          </article>
+
+          <article class="card card-ornament reveal">
+            <div class="card-icon" style="background: rgba(201,168,76,0.12); color: var(--gold-dark);">
+              <i class="fas fa-compass"></i>
+            </div>
+            <div class="research-meta">
+              <span class="research-status status-forthcoming">Autodidacta</span>
+            </div>
+            <h3>The Curiosities</h3>
+            <p>
+              Self-directed explorations beyond any formal curriculum: medieval studies and literature, the history of medicine, epigenetics, alchemy and proto-chemistry, the language of flowers, victorian literature and ghost stories, early and modern science, medicinal herbs and plants, ancient greek and latin texts and plays... the kind of reading that does not always end up in a CV. A hobby, really, that feeds my curiosity and creativity in unexpected ways.
+            </p>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ── METHODS & TOOLS ───────────────────────────────────── -->
+    <section class="section section-alt" aria-labelledby="methods-heading">
+      <div class="container">
+
+        <span class="section-label">How the Work Gets Done</span>
+        <h2 class="section-title" id="methods-heading">Methods &amp; Tools</h2>
+
+        <div class="card-grid-2 stagger-children">
+
+          <div class="card reveal">
+            <div class="card-icon" style="background: var(--navy-pale); color: var(--navy);">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3 style="color: var(--navy);">Computational</h3>
+            <div class="skills-list">
+              <span class="tag tag-navy">Python</span>
+              <span class="tag tag-navy">NetworkX</span>
+              <span class="tag tag-navy">Pandas</span>
+              <span class="tag tag-navy">Matplotlib</span>
+              <span class="tag tag-navy">LaTeX</span>
+              <span class="tag tag-navy">ROOT (CERN)</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-icon" style="background: var(--bg-secondary); color: var(--green-dark); border: 1px solid var(--green-mid);">
+              <i class="fas fa-flask"></i>
+            </div>
+            <h3 style="color: var(--green-dark);">Laboratory</h3>
+            <div class="skills-list">
+              <span class="tag tag-green">Radiation Detection</span>
+              <span class="tag tag-green">XRF Analysis</span>
+              <span class="tag tag-green">PyMca</span>
+              <span class="tag tag-green">LTSpice</span>
+              <span class="tag tag-green">Dosimetry</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-icon" style="background: var(--purpura-pale); color: var(--purpura);">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3 style="color: var(--purpura);">Research Methods</h3>
+            <div class="skills-list">
+              <span class="tag tag-purpura">Bibliometric Analysis</span>
+              <span class="tag tag-purpura">Temporal Networks</span>
+              <span class="tag tag-purpura">Citation Analysis</span>
+              <span class="tag tag-purpura">Archival Research</span>
+              <span class="tag tag-purpura">Academic Writing</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-icon" style="background: rgba(42,107,107,0.10); color: var(--teal);">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3 style="color: var(--teal);">Data Sources</h3>
+            <div class="skills-list">
+              <span class="tag tag-teal">Web of Science</span>
+              <span class="tag tag-teal">Scopus</span>
+              <span class="tag tag-teal">JSTOR</span>
+              <span class="tag tag-teal">BHL</span>
+              <span class="tag tag-teal">Gallica (BnF)</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ── CLOSING QUOTE ────────────────────────────────────── -->
+    <section class="section section-alt">
+      <div class="container" style="max-width: 860px;">
+        <blockquote class="iluminura-border reveal">
+          "Nothing in life is to be feared, it is only to be understood. Now is the time
+          to understand more, so that we may fear less."
+          <br><br>
+          <strong>— Marie Skłodowska-Curie</strong>
+        </blockquote>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ============================================================
+       SCROLL-TO-TOP
+       ============================================================ -->
+  <button id="scroll-top" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Inês da Trindade Abreu <span style="color: var(--gold);">✦</span></span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="common_room.html">Common Room</a>
+        <a href="cabinet_curiosities.html">Cabinet of Curiosities</a>
+        <a href="bibliotheca.html">Bibliotheca</a>
+        <a href="scriptorium.html">Scriptorium</a>
+        <a href="mail_room.html">Mail Room</a>
+      </nav>
+    </div>
+    <p class="footer-copy">
+      © <span id="footer-year"></span> Inês da Trindade Abreu · Fueled by tea and curiosity.
+    </p>
+  </footer>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/main.js" defer></script>
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
+
+<!-- particles.js library -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/stats.js@0.17.0/build/stats.min.js"></script> -->
+<script src="js/network_cabinet.js"></script>
+
+
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear()</script>
+
+</body>
+</html>

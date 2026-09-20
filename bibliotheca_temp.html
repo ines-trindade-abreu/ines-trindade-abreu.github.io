@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Bibliotheca – written works, academic essays, and public science communication by Inês da Trindade Abreu.">
+  <title>Bibliotheca · Inês da Trindade Abreu</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/coatofarms.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="mainhall.html" class="navbar-logo" aria-label="Return to Main Hall">
+      Inês da Trindade Abreu <span>✶</span>
+    </a>
+
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="commonroom.html">Common Room</a></li>
+      <li><a href="cabinetcuriosities.html">Cabinet of Curiosities</a></li>
+      <li><a href="bibliotheca.html" class="active">Bibliotheca</a></li>
+      <li><a href="archives.html">Archives</a></li>
+      <li><a href="scriptorium.html">Scriptorium</a></li>
+      <li><a href="mailroom.html">Mail Room</a></li>
+    </ul>
+
+    <div class="navbar-controls">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+
+      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-content">
+    <!-- BIBLIOTHECA HERO -->
+    <section class="inner-page-hero" style="background-image: url('images/bibliotheca.jpeg');" aria-labelledby="bibliotheca-heading">
+      <canvas id="network-header-canvas"></canvas>
+
+      <div class="bibliotheca-hero-content">
+        <div class="ornament-divider gold-shimmer" aria-hidden="true">
+          <span class="star-sm">✶</span><span class="star-lg">✶</span><span class="star-sm">✶</span>
+        </div>
+
+        <span class="section-label">The Library</span>
+        <h1 id="bibliotheca-heading">Bibliotheca</h1>
+        <p class="subtitle">
+          Written works, academic essays, and articles.<br>
+          <em>From nuclear history to knowledge diffusion.</em>
+        </p>
+
+        <div class="ornament-divider" aria-hidden="true" style="margin-top: 1.5rem;">
+          <span class="star-sm">✶</span><span class="star-lg">✶</span><span class="star-sm">✶</span>
+        </div>
+      </div>
+
+      <!-- Image attribution vertical text, lower left -->
+      <p class="hero-attribution">
+        Image source
+        <a href="https://capitolmuseum.ca.gov/experiences/exhibits/out-of-the-vault-history-of-libraries" target="_blank" rel="noopener noreferrer" class="attr-institution">
+          History of Libraries, State of California Capitol Museum
+        </a>
+        <a href="https://d2ci82p1s8eczl.cloudfront.net/wp-content/uploads/2023/08/21165053/History-of-Libraries-1.jpeg" target="_blank" rel="noopener noreferrer" class="attr-source">
+          The Wren Library at Trinity College, Cambridge University (1695).
+        </a>
+      </p>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="container">
+        <span class="section-label">The Written Record</span>
+        <h2 class="section-title" id="overview-heading">
+          The Written Record
+          <span class="star-cluster" aria-hidden="true">
+            <span class="star-sm">✶</span><span class="star-lg">✶</span><span class="star-sm">✶</span>
+          </span>
+        </h2>
+
+        <p class="drop-cap reveal">
+          This is the Bibliotheca — the library of the manor. Here you will find a curated selection of my written work: my MSc thesis in progress, selected essays and papers produced during my degree at Técnico Lisboa, and articles written for public science communication. None of these texts are formally indexed or peer‑reviewed yet; they are nonetheless part of the intellectual record I stand by.
+        </p>
+        <p class="reveal">
+          If you are looking for a complete, filterable index of everything I have written or built — including smaller course pieces, side projects, and miscellanea — you will find it in the
+          <a href="archives.html" class="btn-inline">Archives</a>. The Bibliotheca is the reading room; the Archives are the catalogue.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCRIPTA -->
+    <section class="section" aria-labelledby="scripta-heading">
+      <!-- particles canvas fills section background -->
+      <div id="particles-js"></div>
+
+      <div class="container" style="position: relative; z-index: 1;">
+        <span class="section-label">Written Works</span>
+        <h2 class="section-title" id="scripta-heading">
+          Scripta
+          <span class="star-cluster" aria-hidden="true">
+            <span class="star-sm">✶</span><span class="star-lg">✶</span><span class="star-sm">✶</span>
+          </span>
+        </h2>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter written works by type">
+          <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-tab" data-filter="thesis" role="tab" aria-selected="false">Thesis</button>
+          <button class="filter-tab" data-filter="essays" role="tab" aria-selected="false">Academic Essays</button>
+          <button class="filter-tab" data-filter="newsletter" role="tab" aria-selected="false">Newsletter</button>
+        </div>
+
+        <!-- FEATURED MSc THESIS -->
+        <article class="featured-pub pub-item reveal" data-category="thesis" aria-labelledby="thesis-title">
+          <div class="featured-pub-inner">
+            <div class="featured-pub-icon" aria-hidden="true">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+
+            <div class="featured-pub-body">
+              <div class="research-meta">
+                <span class="research-status status-forthcoming">In Progress</span>
+                <span class="tag tag-purpura">History of Science</span>
+                <span class="tag tag-navy">Network Science</span>
+                <span class="tag tag-green">Nuclear Physics</span>
+                <span class="pub-year-badge">2025–2026</span>
+              </div>
+
+              <span class="section-label" style="margin-bottom: 0.2rem;">MSc Thesis · Instituto Superior Técnico</span>
+              <h3 id="thesis-title">At the Origin Node</h3>
+              <p class="pub-subtitle">
+                <em>A Temporal Network Analysis of Knowledge Diffusion in the Radioactivity Community, 1898–1938</em>
+              </p>
+
+              <p>
+                My MSc thesis investigates how scientific knowledge diffused through the early radioactivity research community, with a particular focus on Marie Curie as a structural and intellectual node in the citation network. Using temporal network analysis, the work maps the flow of ideas from the discovery of radioactivity in 1898 to the eve of the Second World War — tracing not just what was known, but how and through whom it spread.
+              </p>
+
+              <p class="pub-citation">
+                Abreu, I. T. (forthcoming).
+                <em>At the Origin Node: A Temporal Network Analysis of Knowledge Diffusion in the Radioactivity Community, 1898–1938.</em>
+                MSc Thesis, Instituto Superior Técnico, Universidade de Lisboa.
+              </p>
+
+              <div class="portfolio-links">
+                <span class="btn btn-ghost" aria-disabled="true" style="font-size: 0.83rem; padding: 0.4rem 0.9rem; opacity: 0.5; cursor: not-allowed;">
+                  <i class="fas fa-file-pdf"></i>&nbsp; PDF forthcoming
+                </span>
+                <a href="cabinetcuriosities.html#thesis-heading" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+                  <i class="fas fa-flask"></i>&nbsp; Research Context
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- GROUP HEADER: ACADEMIC ESSAYS -->
+        <div class="pub-group-header" aria-hidden="true">
+          <span><i class="fas fa-scroll"></i>&nbsp; Academic Essays &amp; Course Papers · Técnico Lisboa</span>
+        </div>
+
+        <!-- Example essay items (fill with real data) -->
+        <article class="research-item pub-item reveal" data-category="essays" aria-labelledby="essay-1-title">
+          <div class="research-meta">
+            <span class="research-status status-completed">Completed</span>
+            <span class="tag tag-purpura">History of Science</span>
+            <span class="pub-year-badge">—</span>
+          </div>
+          <h3 id="essay-1-title"><!-- Essay title --></h3>
+          <p class="pub-subtitle"><em><!-- Course / seminar name --></em></p>
+          <p><!-- Brief description of the essay topic, argument, scope (2–3 sentences). --></p>
+          <p class="pub-citation">
+            Abreu, I. T. (—).
+            <em><!-- Title. --></em>
+            Course essay, <!-- Course name -->, Instituto Superior Técnico.
+          </p>
+          <div class="portfolio-links">
+            <a href="#" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+              <i class="fas fa-file-pdf"></i>&nbsp; PDF
+            </a>
+          </div>
+        </article>
+
+        <article class="research-item pub-item reveal" data-category="essays" aria-labelledby="essay-2-title">
+          <div class="research-meta">
+            <span class="research-status status-completed">Completed</span>
+            <span class="tag tag-green">Nuclear Physics</span>
+            <span class="pub-year-badge">—</span>
+          </div>
+          <h3 id="essay-2-title"><!-- Essay title --></h3>
+          <p class="pub-subtitle"><em><!-- Course / seminar name --></em></p>
+          <p><!-- Brief description of the essay topic, argument, scope (2–3 sentences). --></p>
+          <p class="pub-citation">
+            Abreu, I. T. (—).
+            <em><!-- Title. --></em>
+            Course essay, <!-- Course name -->, Instituto Superior Técnico.
+          </p>
+          <div class="portfolio-links">
+            <a href="#" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+              <i class="fas fa-file-pdf"></i>&nbsp; PDF
+            </a>
+          </div>
+        </article>
+
+        <!-- GROUP HEADER: NEWSLETTER -->
+        <div class="pub-group-header" aria-hidden="true">
+          <span><i class="fas fa-newspaper"></i>&nbsp; Newsletter Articles · Nuclear Vision Portugal</span>
+        </div>
+
+        <!-- Manhattan Project series -->
+        <article class="research-item pub-item reveal" data-category="newsletter" aria-labelledby="manhattan-title">
+          <div class="research-meta">
+            <span class="research-status status-active">Active Series</span>
+            <span class="tag tag-green">Nuclear Physics</span>
+            <span class="tag tag-navy">History of Science</span>
+            <span class="pub-year-badge">2024–present</span>
+            <span class="pub-venue">Nuclear Vision Portugal</span>
+          </div>
+          <h3 id="manhattan-title">The Manhattan Project</h3>
+          <p>
+            An ongoing series of articles exploring the Manhattan Project from its scientific, social, and ethical dimensions. The series traces the path from the first atomic fission experiments to the Trinity test and its aftermath — examining not just the physics, but the human and political forces that shaped the bomb’s development, and the uneasy legacy it left behind.
+          </p>
+          <p class="pub-citation">
+            Abreu, I. T. (2024–present).
+            <em>The Manhattan Project</em> [article series]. <em>Nuclear Vision Portugal Newsletter.</em>
+          </p>
+          <div class="portfolio-links">
+            <a href="#" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+              <i class="fas fa-book-open"></i>&nbsp; Read Series
+            </a>
+          </div>
+        </article>
+
+        <!-- History of Uranium -->
+        <article class="research-item pub-item reveal" data-category="newsletter" aria-labelledby="uranium-title">
+          <div class="research-meta">
+            <span class="research-status status-completed">Completed</span>
+            <span class="tag tag-burgundy">Nuclear Physics</span>
+            <span class="tag tag-green">History of Science</span>
+            <span class="pub-year-badge">2024</span>
+            <span class="pub-venue">Nuclear Vision Portugal</span>
+          </div>
+          <h3 id="uranium-title">History of Uranium</h3>
+          <p>
+            A two-part article series tracing uranium’s story from its discovery by Martin Heinrich Klaproth in 1789 through to its pivotal role in the development of nuclear energy and weapons in the twentieth century, situating the element within a broader arc of scientific, industrial, and geopolitical history.
+          </p>
+          <p class="pub-citation">
+            Abreu, I. T. (2024).
+            <em>History of Uranium</em> [2-part series]. <em>Nuclear Vision Portugal Newsletter.</em>
+          </p>
+          <div class="portfolio-links">
+            <a href="#" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+              <i class="fas fa-book-open"></i>&nbsp; Part I
+            </a>
+            <a href="#" class="btn btn-ghost" style="font-size: 0.83rem; padding: 0.4rem 0.9rem;">
+              <i class="fas fa-book-open"></i>&nbsp; Part II
+            </a>
+          </div>
+        </article>
+
+        
+        <p class="particles-attribution">
+            Particle animation by
+            <a href="https://github.com/VincentGarreau/particles.js" target="_blank" rel="noopener noreferrer">Vincent Garreau</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- CLOSING QUOTE -->
+    <section class="section section-alt">
+      <div class="container" style="max-width: 700px;">
+        <blockquote class="iluminura-border reveal">
+          A library implies an act of faith.<br><br>
+          <strong>Victor Hugo</strong>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- SCROLL-TO-TOP BUTTON -->
+  <button id="scroll-top" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Inês da Trindade Abreu <span style="color: var(--gold);">✶</span></span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="commonroom.html">Common Room</a>
+        <a href="cabinetcuriosities.html">Cabinet of Curiosities</a>
+        <a href="bibliotheca.html">Bibliotheca</a>
+        <a href="archives.html">Archives</a>
+        <a href="scriptorium.html">Scriptorium</a>
+        <a href="mailroom.html">Mail Room</a>
+      </nav>
+    </div>
+    <p class="footer-copy">
+      <span id="footer-year"></span> · Inês da Trindade Abreu · Fueled by tea and curiosity.
+    </p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/main.js" defer></script>
+
+  <!-- particles.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <!-- Bibliotheca particles config -->
+  <script src="js/network_bibliotheca.js"></script>
+
+  <!-- Filter logic -->
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const pubItems = document.querySelectorAll('.pub-item');
+    const groupHeaders = document.querySelectorAll('.pub-group-header');
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterTabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+
+        const filter = tab.dataset.filter;
+
+        pubItems.forEach(item => {
+          if (filter === 'all') {
+            item.classList.remove('hidden');
+          } else {
+            const cats = item.dataset.category.split(' ');
+            item.classList.toggle('hidden', !cats.includes(filter));
+          }
+        });
+
+        // Hide group headers if all their items are hidden
+        groupHeaders.forEach(header => {
+          if (filter === 'all') {
+            header.classList.remove('hidden');
+            return;
+          }
+
+          let sibling = header.nextElementSibling;
+          let anyVisible = false;
+
+          while (sibling && !sibling.classList.contains('pub-group-header')) {
+            if (sibling.classList.contains('pub-item') && !sibling.classList.contains('hidden')) {
+              anyVisible = true;
+            }
+            sibling = sibling.nextElementSibling;
+          }
+
+          header.classList.toggle('hidden', !anyVisible);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

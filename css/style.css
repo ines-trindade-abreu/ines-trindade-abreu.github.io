@@ -1148,6 +1148,10 @@ code {
    9d. LIBRARY — bibliotheca.html
 ============================================================ */
 
+/* ============================================================
+9d. LIBRARY — bibliotheca.html
+============================================================ */
+
 .filter-tabs {
   display: flex;
   gap: 0.4rem;
@@ -1175,37 +1179,285 @@ code {
 .filter-tab:hover  { background: var(--bg-secondary); color: var(--green-dark); border-color: var(--border-color); }
 .filter-tab.active { background: var(--bg-secondary); color: var(--gold-dark);  border-color: var(--gold); }
 
-.portfolio-card {
+/* — Group headers between entry clusters — */
+.pub-group-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 2.2rem 0 1.2rem;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.pub-group-header::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border-light);
+}
+
+.pub-group-header.hidden { display: none; }
+
+/* — Year badge — */
+.pub-year-badge {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  padding: 0.15rem 0.55rem;
+  border-radius: 20px;
+}
+
+/* — Venue badge — */
+.pub-venue {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--teal);
+  background: rgba(42, 107, 107, 0.08);
+  border: 1px solid var(--teal-light);
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+}
+
+/* — Citation line — */
+.pub-citation {
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem 0.8rem;
+  border-left: 2px solid var(--border-color);
+  background: var(--bg-secondary);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  max-width: none;
+}
+
+/* — Subtitle (essay subtitle / thesis subtitle) — */
+.pub-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  max-width: none;
+}
+
+/* — Featured publication (thesis) — */
+.featured-pub {
   background: var(--bg-card);
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--gold);
   border-radius: var(--card-radius);
+  padding: 2rem 2.2rem;
+  margin-bottom: 2rem;
+  position: relative;
   overflow: hidden;
   transition: var(--transition-normal);
 }
 
-.portfolio-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.featured-pub::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--gold), var(--burgundy), var(--purpura), var(--navy));
+}
 
-.portfolio-card-img {
-  width: 100%;
-  height: 175px;
-  object-fit: cover;
-  background: var(--bg-secondary);
+.featured-pub:hover { box-shadow: var(--shadow-md); }
+
+.featured-pub-inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.8rem;
+  align-items: start;
+}
+
+.featured-pub-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--purpura-pale);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2.5rem;
-  color: var(--border-color);
+  font-size: 1.6rem;
+  color: var(--purpura);
+  flex-shrink: 0;
 }
 
-.portfolio-card-body { padding: 1.3rem 1.5rem; }
-.portfolio-card h3   { font-size: 1.15rem; margin-bottom: 0.5rem; }
-
+/* — Portfolio links row — */
 .portfolio-links {
   display: flex;
   gap: 0.6rem;
   margin-top: 1rem;
+  flex-wrap: wrap;
 }
 
+/* — Hide/show via filter — */
+.pub-item.hidden { display: none; }
+
+/* — Responsive — */
+@media (max-width: 600px) {
+  .featured-pub-inner { grid-template-columns: 1fr; }
+  .featured-pub-icon  { width: 44px; height: 44px; font-size: 1.2rem; }
+}
+
+/* ============================================================
+9d-ii. ARTICLE PAGES — bibliotheca/*.html
+============================================================ */
+
+/* ── Article hero (title block) ── */
+.article-hero {
+  padding: clamp(3rem, 8vw, 5rem) clamp(1rem, 4vw, 2.5rem) clamp(2rem, 4vw, 3rem);
+  text-align: center;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+/* Illuminated top bar */
+.article-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(
+    to right,
+    var(--gold), var(--burgundy), var(--purpura), var(--navy), var(--teal)
+  );
+}
+
+.article-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: var(--transition-fast);
+  margin-bottom: 1.8rem;
+}
+
+.article-back:hover { color: var(--burgundy); }
+
+.article-deck {
+  font-family: 'Crimson Pro', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: var(--text-secondary);
+  max-width: 60ch;
+  margin: 0.6rem auto 0;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.article-meta-sep { color: var(--border-color); }
+
+/* ── Article body ── */
+.article-body {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem);
+}
+
+/* Override global max-width on p since the container is already narrow */
+.article-body p { max-width: none; font-size: 1.15rem; }
+
+.article-body h2 {
+  margin-top: 2.8rem;
+  padding-top: 0.5rem;
+}
+
+.article-body h3 { margin-top: 2rem; }
+
+/* ── Ornamental section break ── */
+.article-section-break {
+  text-align: center;
+  color: var(--gold);
+  font-size: 1rem;
+  letter-spacing: 0.5em;
+  opacity: 0.65;
+  margin: 2.8rem 0;
+  user-select: none;
+}
+
+/* ── Footnotes ── */
+.article-footnotes {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--border-light);
+}
+
+.article-footnotes h3 {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 0.8rem;
+}
+
+.article-footnotes ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.article-footnotes li {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.article-footnotes a { color: var(--teal); font-size: 0.85rem; margin-left: 0.4rem; }
+
+/* ── Citation block at article bottom ── */
+.article-citation-block {
+  margin-top: 2.5rem;
+  padding: 1.2rem 1.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--card-radius);
+}
+
+.article-citation-block .pub-citation {
+  margin: 0.4rem 0 0;
+  background: transparent;
+  border-left: none;
+  padding: 0;
+}
+
+/* ── Prev / Next navigation ── */
+.article-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding-top: 2rem;
+  margin-top: 3rem;
+  border-top: 1px dashed var(--border-light);
+}
 
 /* ============================================================
    9e. MAIL ROOM — mail_room.html
